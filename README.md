@@ -1,7 +1,27 @@
-# Frontend Technical Test
+# 🎮 Games Cart App
 
-Welcome to the Frontend Technical Test! This test is designed to assess your knowledge and skills in frontend development.
+A sleek and modern game-store web application designed with e-commerce patterns. Users can browse filter, view details, and add items to a shopping cart — delivering a smooth online store experience focused on video games.
 
-The detailed instructions and requirements for this test are defined in the [`CHALLENGE.md`](/CHALLENGE.md) file. Please read it carefully before you start.
+## ✨ Features
 
-Good luck!
+- 🕹️ **Filter games** with clean UI and category filtering
+- 📄 **Game detail pages** with description and screenshots
+- 🛒 **Add to cart / remove from cart**
+- 💰 **Cart summary** with total price calculation
+- 📱 **Fully responsive design**
+- ⚡ **Fast performance** using modern frontend tools
+- 🌐 **API or local JSON data** for game content
+
+## 🛠️ Tech Stack
+
+- Next.js
+- Tailwind
+- Zustand
+- Vitest and React Library Testing
+
+## 🚀 Getting Started
+
+```bash
+npm install
+npm run dev
+```
